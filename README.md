@@ -1,5 +1,7 @@
 # TextUtils
 
+Live demo: http://m-samad.github.io/Textutils
+
 One of my early learning projects (Oct 2022), from before my first job. Archived here from my LinkedIn profile.
 
 Tech stack: React.js, JavaScript, HTML, CSS
