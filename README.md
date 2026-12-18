@@ -1,3 +1,13 @@
+# TextUtils
+
+One of my early learning projects (Oct 2022), from before my first job. Archived here from my LinkedIn profile.
+
+Tech stack: React.js, JavaScript, HTML, CSS
+
+A text tool to change text as you want: uppercase, lowercase, remove extra spaces, clear text. It counts words and characters, estimates reading time, and shows a preview of the text.
+
+---
+
 # Getting Started with Create React App
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
